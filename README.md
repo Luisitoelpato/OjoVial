@@ -30,11 +30,11 @@ Desarrollar una herramienta que permita analizar el movimiento vehicular a parti
 
 ### 1. Selección de video desde el dispositivo
 Carga el archivo de video que deseas analizar desde tu equipo[cite: 1, 7].
-![Seleccionando video desde el dispositivo](capturas/Interfazbuscar-video.png)
+![Seleccionando video desde el dispositivo](Interfaz.png)
 
 ### 2. Análisis del archivo en progreso
 Procesa los fotogramas con seguimiento de progreso y preparación del video renderizado con vectores[cite: 1].
-![Analizando el archivo de video](capturas/Analizando.png)
+![Analizando el archivo de video](/Analizando.png)
 
 ### 3. Reproducción y gráficas sincronizadas
 Visualiza el video analizado junto con las gráficas de velocidad, aceleración y trayectoria en tiempo real[cite: 1, 7].
