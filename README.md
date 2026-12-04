@@ -38,8 +38,8 @@ Procesa los fotogramas con seguimiento de progreso y preparación del video rend
 
 ### 3. Reproducción y gráficas sincronizadas
 Visualiza el video analizado junto con las gráficas de velocidad, aceleración y trayectoria en tiempo real[cite: 1, 7].
-![Reproducción con gráficas sincronizadas](capturas/Graficas.png)
+![Reproducción con gráficas sincronizadas](Graficas.png)
 
 ### 4. Gráfica 3D expandida
 Abre la vista ampliada para observar con mayor detalle el recorrido 3D $(x, y, t)$ generado por los vehículos[cite: 1, 3].
-![Gráfica 3D expandida de trayectorias](capturas/Trayectoria.png)
+![Gráfica 3D expandida de trayectorias](Trayectoria.png)
